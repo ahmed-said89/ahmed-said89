@@ -57,9 +57,7 @@ SQL Server · Power BI · Power Apps · Power Automate · SharePoint · Excel ·
 </a>
 <a href="mailto:ahmedsaid98@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-</a>d98@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-</a>
+
 
 
 
