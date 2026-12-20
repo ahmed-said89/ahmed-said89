@@ -1,81 +1,63 @@
 # Hi, I'm Ahmed Said 👋
 
-### Planning Analyst | Data Analyst | Aspiring Data Engineer
+**Data Analyst | BI & Power Platform Developer | Data Engineering**
 
-I am a Planning Analyst with hands-on experience in production planning, business analytics, and database management. I specialize in analyzing operational data, building interactive dashboards, and transforming raw data into actionable business insights.
+I'm a data professional with hands-on experience in production planning and manufacturing analytics (garment/denim industry). I turn raw operational data into dashboards, automated workflows and reliable data models, from SQL Server and ETL pipelines to Power BI reports and Power Platform business apps.
 
-My technical background includes SQL Server, Power BI, Excel, Python, and ETL processes. I am passionate about Data Engineering and continuously developing my skills in Data Warehousing, data modeling, and scalable data solutions.
-
----
-
-## 📊 Data Analytics
-
-- Microsoft Excel (Advanced)
-- Power BI (Power Query, DAX, Data Modeling)
-- SQL Data Analysis
-- KPI Reporting & Dashboard Development
-- Data Cleaning & Transformation
-- Business & Production Data Analysis
+I'm building on a strong BI and SQL foundation and growing into data engineering: data warehousing, dimensional modeling and scalable pipelines.
 
 ---
 
-## 🏭 Planning Analytics
+## 📊 Data Analytics & BI
+- Power BI (Power Query, DAX, Data Modeling, Row-Level Security)
+- Advanced Excel
+- SQL data analysis
+- KPI reporting & dashboard development
+- Data cleaning & transformation
+- Production, inventory and planning analytics
 
-- Production Planning
-- Order Tracking & Monitoring
-- Inventory Analysis
-- Fabric Shrinkage & Loss Analysis
-- Operational Reporting
-- Production Performance Analysis
-
----
+## 🧩 Power Platform (project-based)
+- SharePoint Online (lists, libraries, permissions)
+- Power Apps (canvas apps, barcode scanning)
+- Power Automate (alerts, approvals, file-import validation)
+- Integration with Power BI for end-to-end solutions
 
 ## ⚙️ Data Engineering
-
 - SQL Server (T-SQL)
-- SSIS (ETL)
-- Data Warehousing (DWH)
-- Dimensional Modeling (Star & Snowflake Schemas)
-- ETL Pipeline Development
-- Python for Data Processing & Automation
+- SSIS (ETL) / SSAS / SSRS
+- Data Warehousing & dimensional modeling (Star & Snowflake)
+- ETL pipeline development
+- Python for data processing & automation
+
+## 🏭 Domain Knowledge
+- Production planning & order tracking
+- Fabric inventory, shrinkage & waste analysis
+- Operational reporting & production performance
+
+## 🛠️ Tools
+SQL Server · Power BI · Power Apps · Power Automate · SharePoint · Excel · Python · SSIS · SSRS · Git & GitHub
 
 ---
 
-## 🗄️ Database Management
+## 🚀 Featured Project
+**Fabric & Waste Tracking System (Prototype)**: an end-to-end Power Platform solution (SharePoint, Power Apps, Power Automate, Power BI) that tracks fabric rolls from receiving to cutting and waste, with packing-list import validation and customer-level security. Built on synthetic data.
 
-- Database Design
-- Query Optimization
-- Performance Tuning
-- Database Administration
-
----
-
-## 🛠️ Tools & Technologies
-
-- SQL Server
-- Power BI
-- Microsoft Excel
-- Python
-- SSIS
-- SSRS
-- Git & GitHub
-
----
+👉 [View the project](https://github.com/YOUR-USERNAME/fabric-tracking-power-platform)
 
 ## 📌 Current Focus
+- Business Intelligence & Data Analytics
+- Power Platform solutions
+- Data Warehousing & Data Engineering
+- SQL performance optimization
 
-- Data Analytics
-- Business Intelligence
-- Data Engineering
-- Production Planning Analytics
-- SQL Performance Optimization
+## 📫 Let's Connect
 
-### 📫 Let's Connect:
 <a href="https://www.linkedin.com/in/ahmed-said-bi" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
-
 <a href="mailto:ahmedsaid98@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+</a>d98@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
 </a>
 
